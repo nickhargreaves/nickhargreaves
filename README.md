@@ -21,9 +21,9 @@ Today I run **[Hiruko](https://hiruko.xyz)**, where I build SaaS products and pr
 
 | Product | What it is |
 |---------|-----------|
-| **Kazios** | SaaS product built and operated under Hiruko |
-| **Lifing** | SaaS product built and operated under Hiruko |
-| **AkiliQuest** | SaaS product built and operated under Hiruko |
+| **Kazios** | Modular, agentic ERP for growing teams |
+| **Lifing** | Private, offline, AI powered app built for individual use designed to turn intention into daily action |
+| **AkiliQuest** | Gamified learning platform with chat-style questions, stories, leaderboards, streaks, and group trivias. |
 
 ---
 
