@@ -13,7 +13,7 @@
 
 CTO and technical leader designing and scaling **distributed fintech systems** across Africa for 15+ years. I've led engineering at **Koa/Lotus**, **Choice Bank**, and **MFS Africa** (now Onafriq) — building payments infrastructure, banking-as-a-service, and cross-border money movement.
 
-Today I run **[Hiruko](https://hiruko.xyz)**, where I build SaaS products and provide fractional CTO advisory to startups and fintech teams. Hands-on across architecture, cloud, DevOps, and AI.
+Today I run **[Hiruko](https://hiruko.kazios.cloud)**, where I build SaaS products and provide fractional CTO advisory to startups and fintech teams. Hands-on across architecture, cloud, DevOps, and AI.
 
 ---
 
