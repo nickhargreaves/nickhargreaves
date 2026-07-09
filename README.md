@@ -49,7 +49,7 @@ Today I run **[Hiruko](https://hiruko.xyz)**, where I build SaaS products and pr
 ## 📫 Connect
 
 [![Website](https://img.shields.io/badge/Website-nickhargreaves.com-000?style=flat-square&logo=safari)](https://nickhargreaves.com)
-[![Hiruko](https://img.shields.io/badge/Hiruko-hiruko.xyz-555?style=flat-square&logo=rocket)](https://hiruko.xyz)
+[![Hiruko](https://img.shields.io/badge/Hiruko-hiruko.xyz-555?style=flat-square&logo=rocket)](https://hiruko.kazios.cloud)
 [![Medium](https://img.shields.io/badge/Medium-@nickhargreaves-black?style=flat-square&logo=medium)](https://nickhargreaves.medium.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nickhargreaveske-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/nickhargreaveske)
 
